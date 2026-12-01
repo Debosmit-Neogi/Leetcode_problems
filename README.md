@@ -21,6 +21,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Sorting
@@ -49,6 +50,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -98,6 +100,7 @@
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Rolling Hash
 | Problem Name | Difficulty |
@@ -111,4 +114,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
