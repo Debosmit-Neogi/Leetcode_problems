@@ -4,6 +4,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -27,12 +28,14 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/2747-count-zero-request-servers/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/3934-smallest-unique-subarray/) | Hard |
@@ -134,4 +137,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1201-ugly-number-iii/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Debosmit-Neogi/Leetcode_problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
